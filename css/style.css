@@ -1,0 +1,43 @@
+:root{
+  --brand:#b40404d8;
+  --muted:#6c757d;
+}
+body{
+  font-family: 'Segoe UI', sans-serif;
+  background-color:#fafafa;
+}
+.site-title{
+  font-weight:600;
+  color:black;
+  text-decoration:none;
+}
+.site-title:hover{ color:var(--brand); }
+.nav-link{ color:var(--muted); }
+.nav-link.active{ color:var(--brand)!important; font-weight:500; }
+.site-footer{ font-size:0.9rem; }
+.gallery img{
+  cursor:pointer;
+  transition:transform .3s ease;
+  border-radius:6px;
+}
+.gallery img:hover{
+  transform:scale(1.05);
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+}
+
+.site-footer {
+  margin-top: auto;
+}
